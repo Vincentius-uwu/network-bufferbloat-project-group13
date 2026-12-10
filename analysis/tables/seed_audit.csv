@@ -1,0 +1,6 @@
+experiment,runs,configurations,min_seeds,max_seeds
+exp1,210,21,10,10
+exp2,280,28,10,10
+exp3,200,20,10,10
+exp4a,100,10,10,10
+exp4b,40,4,10,10
