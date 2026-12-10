@@ -185,7 +185,7 @@ def sample_timeseries(trace, t_start, t_end, step=0.05):
     return out
 
 
-def run_exp3(seeds=(0, 1, 2, 3, 4)):
+def run_exp3(seeds=tuple(range(10))):
     print("=== Running Experiment 3: TCP AIMD Buffer Size Sweep (1 & 4 flows) ===")
     rows = []
     for n_flows in (1, 4):
@@ -230,7 +230,7 @@ def run_exp3(seeds=(0, 1, 2, 3, 4)):
 
 # Exp 4: Mixed Traffic (TCP + VoIP/Ping) & Mitigation Comparison
 
-def run_exp4(sweep_seeds=(0, 1, 2, 3, 4), mitigation_seeds=tuple(range(10))):
+def run_exp4(sweep_seeds=tuple(range(10)), mitigation_seeds=tuple(range(10))):
     print("=== Running Experiment 4a: TCP + Interactive VoIP/Ping Sweep ===")
     sweep_rows = []
     for K in BUFFER_SIZES:
