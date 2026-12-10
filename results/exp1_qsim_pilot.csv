@@ -1,0 +1,4 @@
+load,buffer_size,utilization,mean_total_delay_s,mean_population,loss_rate
+0.5,20,0.4993,0.00233,0.973975,0.0
+0.9,20,0.8687,0.00903,6.632208,0.0173
+1.2,20,0.9927,0.018606,15.359906,0.1726
