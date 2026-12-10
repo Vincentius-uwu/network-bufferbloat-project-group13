@@ -2,7 +2,7 @@
 
 **Course:** MESIIN475226 — Computer Networks (ESILV)  
 **Topic:** Topic 6 — The Bufferbloat Problem  
-**Group 13:** Vincent Taichi, Dylan, Chiara
+**Group 13:** Vincent Taichi NGUYEN TINH, Dylan YOUSSOUF, Carol Maud Chiara MOUANGA COMLAN
 
 ---
 
