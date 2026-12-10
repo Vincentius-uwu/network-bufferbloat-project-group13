@@ -1,7 +1,6 @@
 # The Bufferbloat Problem — Router Buffer Size & Network Performance
 
 **Course:** MESIIN475226 — Computer Networks (ESILV)  
-**Instructor:** Dr. Hrishikesh Dutta, Assistant Professor  
 **Topic:** Topic 6 — The Bufferbloat Problem  
 **Group 13:** Vincent Taichi, Dylan, Chiara
 
@@ -97,6 +96,6 @@ All Python simulations use fixed random seeds (`0..9`), reproducing identical CS
 
 ## Team Contributions
 
-- **Dylan (Member 1):** Core discrete-event simulator (`simulator.py`), $M/M/1/K$ analytical model (`theory.py`), verification checks (`test_simulator.py`), Experiments 1 & 2 (`run_queue_experiments.py`), Report Sections 3–4.
-- **Vincent Taichi (Member 2):** Closed-loop TCP AIMD sender, interactive VoIP/Ping probe, RED & CoDel AQM routers (`traffic.py`), Experiments 3 & 4 (`run_tcp_experiments.py`), main `README.md`, Report Sections 1–2.
-- **Chiara (Member 3):** Reproducible statistical aggregation and visualization pipeline (`plot_results.py`, `analysis/`), independent `Qsim.exe` validation (`validate_qsim.py`), Report Sections 5–7.
+- **Dylan YOUSSOUF(Member 1):** Core discrete-event simulator (`simulator.py`), $M/M/1/K$ analytical model (`theory.py`), verification checks (`test_simulator.py`), Experiments 1 & 2 (`run_queue_experiments.py`), Report Sections 3–4.
+- **Vincent Taichi NGUYEN TINH(Member 2):** Closed-loop TCP AIMD sender, interactive VoIP/Ping probe, RED & CoDel AQM routers (`traffic.py`), Experiments 3 & 4 (`run_tcp_experiments.py`), main `README.md`, Report Sections 1–2.
+- **Carol Maud Chiara MOUANGA COMLAN (Member 3):** Reproducible statistical aggregation and visualization pipeline (`plot_results.py`, `analysis/`), independent `Qsim.exe` validation (`validate_qsim.py`), Report Sections 5–7.
